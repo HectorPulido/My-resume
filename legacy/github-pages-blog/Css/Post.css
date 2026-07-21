@@ -1,0 +1,62 @@
+#Titulo
+{
+    color: #fff;
+    text-shadow: 0 .05rem .1rem rgba(0, 0, 0, .5);
+    background-size: cover;
+    background-position: center;
+    height: auto;
+    text-align: center;
+}
+#Titulo h1 
+{
+    font-size: 2em;
+}
+#Content
+{
+    background-color: #fff;
+    color: #333;
+    text-align: justify;
+    padding: 2em 6em;
+}
+#Content h2
+{
+    font-size: 1.5em;
+    width: 100%;
+}
+#Content p
+{
+    width: 100%;
+}
+#Content a
+{
+    color: #333;
+    text-decoration: underline;
+}
+#Content img
+{
+    max-width: 100%;
+    max-height: 20em;
+}
+pre
+{
+    width: 100%;
+    background: #333;
+    color: #fff;
+}
+iframe
+{
+    margin-bottom: 1em;
+}
+#Content .Boton
+{
+    text-decoration: none;
+    color: #fff;
+}
+
+@media (max-width: 600px) 
+{
+	#Content
+	{
+		padding: 1em;
+	}
+}
