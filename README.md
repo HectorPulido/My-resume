@@ -123,5 +123,5 @@ nginx.conf
 
 The `legacy/` folder preserves older versions of my web presence (kept out of the Docker build):
 
-- [`legacy/github-pages-blog`](legacy/github-pages-blog) — my 2018-2020 portfolio and blog, still live at <https://hectorpulido.github.io/>.
+- [`legacy/github-pages-blog`](legacy/github-pages-blog) — my 2018-2020 portfolio and blog: a backend-less blog engine in vanilla JS that fetches and renders posts client-side straight from GitHub Pages — it even has a post explaining the trick.
 - [`legacy/django-portfolio`](legacy/django-portfolio) — a portfolio/content manager made with Django.
