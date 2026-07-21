@@ -118,3 +118,10 @@ Dockerfile
 docker-compose.yml
 nginx.conf
 ```
+
+## Legacy
+
+The `legacy/` folder preserves older versions of my web presence (kept out of the Docker build):
+
+- [`legacy/github-pages-blog`](legacy/github-pages-blog) — my 2018-2020 portfolio and blog, still live at <https://hectorpulido.github.io/>.
+- [`legacy/django-portfolio`](legacy/django-portfolio) — a portfolio/content manager made with Django.
