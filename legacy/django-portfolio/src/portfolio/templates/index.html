@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+{% for section in page_data.sections %}
+<div>
+    {% if section.image_position == 'top' %}
+    {% include 'section_images.html' %}
+    {% endif %}
+
+    <div>{% autoescape off %}{{ section.html_data }}{% endautoescape %}</div>
+
+    {% if section.image_position == 'bottom' %}
+    {% include 'section_images.html' %}
+    {% endif %}
+</div>
+{% endfor %}
+
+{% endblock content %}
